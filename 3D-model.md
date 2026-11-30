@@ -14,23 +14,14 @@
 | **Included Elements** | `base box`, `closure 1`, `closure 2`, `closure 3`, `revolver`, `rod for revolver`, `holder`, `Assembly 1` |
 | **Web Hosting** | GitHub Pages (Static HTML/Markdown) |
 | **Viewer Integration** | Direct Onshape links + optional local `.glb`/`.stl` exports |
-<img width="792" height="397" alt="Screenshot 2026-11-29 121339" src="https://github.com/user-attachments/assets/0fe2e018-08e6-4a73-9209-eab9e9302e19" />
-<img width="922" height="495" alt="Screenshot 2026-11-29 121344" src="https://github.com/user-attachments/assets/4ebfde5d-53a0-4872-be50-71119f696d2d" />
-<img width="647" height="512" alt="Screenshot 2026-11-29 121353" src="https://github.com/user-attachments/assets/d06e0b8b-7618-40dd-a010-acb2b03d324a" />
-<img width="632" height="625" alt="Screenshot 2026-11-29 121357" src="https://github.com/user-attachments/assets/d03406cd-c744-44fa-b0ce-2e9abb827b6c" />
-<img width="457" height="532" alt="Screenshot 2026-11-29 121408" src="https://github.com/user-attachments/assets/e8db32ed-4d38-421a-87ee-c062ad383db6" />
-<img width="562" height="436" alt="Screenshot 2026-11-29 121412" src="https://github.com/user-attachments/assets/eee1e8aa-b36e-4761-976d-b0652544afe6" />
-<img width="925" height="606" alt="Screenshot 2026-11-30 142826" src="https://github.com/user-attachments/assets/133aa204-8d2e-4863-9def-4065d49f7f8c" />
-<img width="972" height="471" alt="Screenshot 2026-11-30 142937 - Copy" src="https://github.com/user-attachments/assets/5c171bb6-fcbe-4b55-afd0-3300c48ae12e" />
-<img width="910" height="555" alt="Screenshot 2026-11-30 142959 - Copy" src="https://github.com/user-attachments/assets/7cfe95af-5f9c-4ad4-b6fe-14d98ca31e29" />
-<img width="716" height="507" alt="Screenshot 2026-11-30 143021" src="https://github.com/user-attachments/assets/c1f728bf-2cc8-4f84-9728-712624a2fe26" />
-<img width="477" height="435" alt="Screenshot 2026-11-30 143039 - Copy" src="https://github.com/user-attachments/assets/7394178b-c3f6-462d-8098-1da298f2cb27" />
-<img width="477" height="435" alt="Screenshot 2026-11-30 143039" src="https://github.com/user-attachments/assets/f9b4f440-fee4-4fd8-a231-83a28a478982" />
-<img width="620" height="395" alt="Screenshot 2026-11-30 143057" src="https://github.com/user-attachments/assets/bda0fa41-ac02-4533-97e2-b9e4805886a6" />
-<img width="502" height="267" alt="Screenshot 2026-11-30 143114" src="https://github.com/user-attachments/assets/ef47820f-5a10-42e9-a1e4-50b27d3bb54c" />
-<img width="892" height="582" alt="Screenshot 2026-11-30 143340" src="https://github.com/user-attachments/assets/3b4a4e8e-8d19-407a-848d-7721fbafc4c7" />
-<img width="350" height="375" alt="Screenshot 2026-11-30 143456" src="https://github.com/user-attachments/assets/a1a9f0ec-98ab-4584-b61b-07057cf39402" />
-
+<img width="792" height="397" alt="2" src="https://github.com/user-attachments/assets/19acaf87-8ba3-4761-b7ef-aa297c71fa7e" />
+<img width="922" height="495" alt="3" src="https://github.com/user-attachments/assets/8ed45054-9bd8-472d-9d13-1276f411c262" />
+<img width="647" height="512" alt="4" src="https://github.com/user-attachments/assets/7e4bb13e-4c34-4a6d-9f00-9c199def3771" />
+<img width="632" height="625" alt="5" src="https://github.com/user-attachments/assets/8babf4d7-16f8-423d-97f9-d6d2387987b5" />
+<img width="457" height="532" alt="6" src="https://github.com/user-attachments/assets/1982ea31-243e-4fe2-81d4-91e57e6109b2" />
+<img width="562" height="436" alt="7" src="https://github.com/user-attachments/assets/ca1b112b-c20c-477c-a9d7-d589cc68c0e6" />
+<img width="1048" height="572" alt="8" src="https://github.com/user-attachments/assets/24ebac1c-5d5d-4fe5-8c49-5e871c1ae5fd" />
+<img width="832" height="505" alt="WhatsApp Image 2026-11-30 at 8 57 10 PM" src="https://github.com/user-attachments/assets/ec755f1d-98d2-4406-b00b-1c07f63b0692" />
 
 ---
 
