@@ -1,308 +1,40 @@
-`<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Onshape CAD Models — Final Project</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: #334155;
-    }
+# Team Number-06: Onshape CAD Showcase
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+> **Project Overview:** A showcase of the CAD parts, enclosures, mechanisms, and sub-assemblies modeled in Onshape for the engineering project (`final project eng exp`).
 
-    body {
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      padding: 2rem 1rem;
-    }
+---
 
-    .container {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
+## Technical Specifications
 
-    header {
-      margin-bottom: 1.75rem;
-    }
+| Feature | Details |
+| :--- | :--- |
+| **CAD Platform** | Onshape (Browser-Based Parametric CAD) |
+| **Document ID** | `f6164d0c6d3f0a6a776c6115` |
+| **Workspace ID** | `beca777f4b3110a536964048` |
+| **Included Elements** | `base box`, `closure 1`, `closure 2`, `closure 3`, `revolver`, `rod for revolver`, `holder`, `Assembly 1` |
+| **Web Hosting** | GitHub Pages (Static HTML/Markdown) |
+| **Viewer Integration** | Direct Onshape links + optional local `.glb`/`.stl` exports |
+<img width="792" height="397" alt="Screenshot 2026-11-29 121339" src="https://github.com/user-attachments/assets/0fe2e018-08e6-4a73-9209-eab9e9302e19" />
+<img width="922" height="495" alt="Screenshot 2026-11-29 121344" src="https://github.com/user-attachments/assets/4ebfde5d-53a0-4872-be50-71119f696d2d" />
+<img width="647" height="512" alt="Screenshot 2026-11-29 121353" src="https://github.com/user-attachments/assets/d06e0b8b-7618-40dd-a010-acb2b03d324a" />
+<img width="632" height="625" alt="Screenshot 2026-11-29 121357" src="https://github.com/user-attachments/assets/d03406cd-c744-44fa-b0ce-2e9abb827b6c" />
+<img width="457" height="532" alt="Screenshot 2026-11-29 121408" src="https://github.com/user-attachments/assets/e8db32ed-4d38-421a-87ee-c062ad383db6" />
+<img width="562" height="436" alt="Screenshot 2026-11-29 121412" src="https://github.com/user-attachments/assets/eee1e8aa-b36e-4761-976d-b0652544afe6" />
+<img width="925" height="606" alt="Screenshot 2026-11-30 142826" src="https://github.com/user-attachments/assets/133aa204-8d2e-4863-9def-4065d49f7f8c" />
+<img width="972" height="471" alt="Screenshot 2026-11-30 142937 - Copy" src="https://github.com/user-attachments/assets/5c171bb6-fcbe-4b55-afd0-3300c48ae12e" />
+<img width="910" height="555" alt="Screenshot 2026-11-30 142959 - Copy" src="https://github.com/user-attachments/assets/7cfe95af-5f9c-4ad4-b6fe-14d98ca31e29" />
+<img width="716" height="507" alt="Screenshot 2026-11-30 143021" src="https://github.com/user-attachments/assets/c1f728bf-2cc8-4f84-9728-712624a2fe26" />
+<img width="477" height="435" alt="Screenshot 2026-11-30 143039 - Copy" src="https://github.com/user-attachments/assets/7394178b-c3f6-462d-8098-1da298f2cb27" />
+<img width="477" height="435" alt="Screenshot 2026-11-30 143039" src="https://github.com/user-attachments/assets/f9b4f440-fee4-4fd8-a231-83a28a478982" />
+<img width="620" height="395" alt="Screenshot 2026-11-30 143057" src="https://github.com/user-attachments/assets/bda0fa41-ac02-4533-97e2-b9e4805886a6" />
+<img width="502" height="267" alt="Screenshot 2026-11-30 143114" src="https://github.com/user-attachments/assets/ef47820f-5a10-42e9-a1e4-50b27d3bb54c" />
+<img width="892" height="582" alt="Screenshot 2026-11-30 143340" src="https://github.com/user-attachments/assets/3b4a4e8e-8d19-407a-848d-7721fbafc4c7" />
+<img width="350" height="375" alt="Screenshot 2026-11-30 143456" src="https://github.com/user-attachments/assets/a1a9f0ec-98ab-4584-b61b-07057cf39402" />
 
-    header h1 {
-      font-size: 1.8rem;
-      margin-bottom: 0.4rem;
-    }
 
-    header p {
-      color: var(--muted);
-      font-size: 0.98rem;
-    }
+---
 
-    .notice {
-      background: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #e0f2fe;
-      padding: 0.85rem 1rem;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      margin-bottom: 1.5rem;
-    }
 
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.5rem;
-    }
 
-    .filter-btn {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.45rem 0.9rem;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 0.88rem;
-      transition: all 0.15s ease;
-    }
-
-    .filter-btn:hover,
-    .filter-btn.active {
-      background: var(--accent);
-      color: #0f172a;
-      border-color: var(--accent);
-      font-weight: 600;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .preview {
-      height: 170px;
-      background: #0b1120;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      overflow: hidden;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .preview img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .card-body {
-      padding: 1rem;
-      flex: 1;
-    }
-
-    .tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      padding: 0.15rem 0.55rem;
-      border-radius: 6px;
-      margin-bottom: 0.5rem;
-    }
-
-    .card-title {
-      font-size: 1.1rem;
-      margin-bottom: 0.35rem;
-    }
-
-    .card-desc {
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-
-    .card-footer {
-      padding: 0.85rem 1rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      gap: 0.6rem;
-    }
-
-    .btn {
-      text-decoration: none;
-      font-size: 0.85rem;
-      padding: 0.45rem 0.75rem;
-      border-radius: 8px;
-      font-weight: 600;
-      display: inline-block;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0f172a;
-    }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <h1>Final Project Eng Exp — Onshape Models</h1>
-      <p>Browse the parts, closures, revolver mechanism, holder, and full assembly.</p>
-    </header>
-
-    <div class="notice">
-      <strong>Note:</strong> Onshape blocks direct <code>&lt;iframe&gt;</code> embedding on external sites. Use <strong>Open in Onshape</strong> to inspect live geometry, or add exported <code>.glb</code> files and a <code>&lt;model-viewer&gt;</code> component for in-page 3D rotation.
-    </div>
-
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="modelGrid"></div>
-  </div>
-
-  <script>
-    const DOC_BASE =
-      "https://cad.onshape.com/documents/f6164d0c6d3f0a6a776c6115/w/beca777f4b3110a536964048";
-
-    // Replace "<ELEMENT_ID>" for each tab by clicking that tab in Onshape and copying its /e/<id> segment.
-    const MODELS = [
-      {
-        name: "base box",
-        type: "Part Studio",
-        description: "Main structural housing with mounting bosses and side cutouts.",
-        image: "assets/base-box.png",
-        url: `${DOC_BASE}/e/e255e8c1aa80248a5b09df44`
-      },
-      {
-        name: "closure 1",
-        type: "Part Studio",
-        description: "Enclosure cover / closure component 1.",
-        image: "assets/closure-1.png",
-        url: `${DOC_BASE}/e/<CLOSURE_1_ELEMENT_ID>`
-      },
-      {
-        name: "closure 2",
-        type: "Part Studio",
-        description: "Enclosure cover / closure component 2.",
-        image: "assets/closure-2.png",
-        url: `${DOC_BASE}/e/<CLOSURE_2_ELEMENT_ID>`
-      },
-      {
-        name: "closure 3",
-        type: "Part Studio",
-        description: "Enclosure cover / closure component 3.",
-        image: "assets/closure-3.png",
-        url: `${DOC_BASE}/e/<CLOSURE_3_ELEMENT_ID>`
-      },
-      {
-        name: "revolver",
-        type: "Part Studio",
-        description: "Rotating revolver component.",
-        image: "assets/revolver.png",
-        url: `${DOC_BASE}/e/<REVOLVER_ELEMENT_ID>`
-      },
-      {
-        name: "rod for revolver",
-        type: "Part Studio",
-        description: "Shaft / rod supporting the revolver mechanism.",
-        image: "assets/rod-for-revolver.png",
-        url: `${DOC_BASE}/e/<ROD_ELEMENT_ID>`
-      },
-      {
-        name: "holder",
-        type: "Part Studio",
-        description: "Support / mounting holder component.",
-        image: "assets/holder.png",
-        url: `${DOC_BASE}/e/<HOLDER_ELEMENT_ID>`
-      },
-      {
-        name: "Assembly 1",
-        type: "Assembly",
-        description: "Full sub-assembly combining parts and mates.",
-        image: "assets/assembly-1.png",
-        url: `${DOC_BASE}/e/<ASSEMBLY_1_ELEMENT_ID>`
-      }
-    ];
-
-    const categories = ["All", ...new Set(MODELS.map((m) => m.type))];
-    let activeCategory = "All";
-
-    const filtersEl = document.getElementById("filters");
-    const gridEl = document.getElementById("modelGrid");
-
-    function renderFilters() {
-      filtersEl.innerHTML = "";
-      categories.forEach((cat) => {
-        const btn = document.createElement("button");
-        btn.className = `filter-btn ${cat === activeCategory ? "active" : ""}`;
-        btn.textContent = cat;
-        btn.onclick = () => {
-          activeCategory = cat;
-          renderFilters();
-          renderGrid();
-        };
-        filtersEl.appendChild(btn);
-      });
-    }
-
-    function renderGrid() {
-      const filtered =
-        activeCategory === "All"
-          ? MODELS
-          : MODELS.filter((m) => m.type === activeCategory);
-
-      gridEl.innerHTML = filtered
-        .map(
-          (model) => `
-          <article class="card">
-            <div>
-              <div class="preview">
-                <img
-                  src="${model.image}"
-                  alt="${model.name} preview"
-                  onerror="this.replaceWith(Object.assign(document.createElement('span'), { textContent: 'Add image at ${model.image}' }))"
-                />
-              </div>
-              <div class="card-body">
-                <span class="tag">${model.type}</span>
-                <h2 class="card-title">${model.name}</h2>
-                <p class="card-desc">${model.description}</p>
-              </div>
-            </div>
-            <div class="card-footer">
-              <a class="btn btn-primary" href="${model.url}" target="_blank" rel="noopener noreferrer">
-                Open in Onshape
-              </a>
-            </div>
-          </article>
-        `
-        )
-        .join("");
-    }
-
-    renderFilters();
-    renderGrid();
-  </script>
-</body>
-</html>`
+Direct links always open your current Onshape workspace (if shared/accessible), while exported `.glb`/`.stl` files or screenshots require re-exporting and pushing to GitHub.
+</details>
